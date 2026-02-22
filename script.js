@@ -1,4 +1,10 @@
 const divContainer = document.getElementById('div-container');
+const colorPicker = document.getElementById('colorPicker');
+let color = colorPicker.value;
+
+colorPicker.addEventListener('input', (e) => {
+    color = e.target.value;
+});
 
 let gridSize = 16;
 function changeGridSize(){
@@ -28,11 +34,15 @@ function buildGrid(){
         row.appendChild(square);
 
         square.addEventListener('mouseenter', () =>{
-            square.classList.add('color');
+            square.style.backgroundColor = color;     
         });
     }
     divContainer.appendChild(row);  
 }
+}
+function clearGrid(){
+    divContainer.innerHTML = "";
+    buildGrid();
 }
 
 buildGrid();

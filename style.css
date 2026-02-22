@@ -14,8 +14,8 @@ body{
 #div-container{
     display: flex;
     flex-direction: column;
-    width: 480px;
-    height: 480px;
+    width: 500px;
+    height: 500px;
     border: 2px solid black;
 }
 .row{
@@ -27,11 +27,12 @@ body{
     flex: 1;
     background-color: white;
 }
-.color{
-    background-color: black;
-}
-#gridSizeButton{
-    padding: 10px;  
-    margin: 15px;
+#gridSizeButton, #clearGrid{
+    padding: 5px;  
+    margin: 5px 10px;
     font-size: 20px;
+    width: 200px;
+}
+#colorPicker{
+    margin: 10px;
 }
